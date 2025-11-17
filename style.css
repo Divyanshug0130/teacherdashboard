@@ -1,0 +1,102 @@
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f5f6fa;
+  color:#111;
+}
+.navbar{
+  background:#111;
+  color:#fff;
+  padding:10px 20px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+.navbar a{
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+}
+.navbar a:hover{text-decoration:underline;}
+.navbar .spacer{flex:1;}
+.navbar .user{font-size:12px;opacity:0.8;}
+
+.page{max-width:1100px;margin:20px auto;padding:0 10px;}
+.card{
+  background:#fff;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+  padding:16px;
+  margin-bottom:16px;
+}
+.table{width:100%;border-collapse:collapse;font-size:14px;}
+.table th,.table td{
+  border:1px solid #e5e7eb;
+  padding:8px;
+  text-align:left;
+}
+.table th{background:#f3f4f6;}
+
+.badge{
+  padding:3px 8px;
+  border-radius:999px;
+  font-size:12px;
+  border:1px solid transparent;
+}
+.badge.pending{background:#fef3c7;border-color:#facc15;}
+.badge.approved{background:#dcfce7;border-color:#22c55e;}
+.badge.rejected{background:#fee2e2;border-color:#ef4444;}
+
+.input,textarea,select{
+  width:100%;
+  padding:7px 9px;
+  border-radius:6px;
+  border:1px solid #d1d5db;
+  font-size:14px;
+}
+textarea{resize:vertical;min-height:60px;}
+
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.btn{
+  display:inline-block;
+  padding:7px 14px;
+  border-radius:6px;
+  border:1px solid #111;
+  background:#111;
+  color:#fff;
+  font-size:14px;
+  cursor:pointer;
+  text-decoration:none;
+}
+.btn.secondary{background:#fff;color:#111;}
+.btn.danger{background:#b91c1c;border-color:#b91c1c;}
+.btn.success{background:#15803d;border-color:#15803d;}
+
+.mt-1{margin-top:4px;}
+.mt-2{margin-top:8px;}
+.mt-3{margin-top:12px;}
+
+.alert{
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:13px;
+  margin-bottom:10px;
+}
+.alert.error{background:#fee2e2;border:1px solid #ef4444;color:#991b1b;}
+.alert.ok{background:#dcfce7;border:1px solid #16a34a;color:#14532d;}
+
+.login-wrap{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+}
+.login-card{max-width:380px;width:100%;}
+
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#9ca3af;
+  margin:16px 0;
+}
